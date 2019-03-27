@@ -11,7 +11,7 @@ Find Your Buddy is a web application to make adoption fast and easy.
 - [ ] Adoption form
 
 ## Design Docs
-- [ ] [Wireframes][wireframes]
+- [X] [Wireframes][wireframes]
 - [ ] [Component Hierarchy][components]
 - [ ] [API Endpoints & Routes][api]
 - [ ] [Sample State][state] 
