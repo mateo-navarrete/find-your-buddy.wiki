@@ -1,43 +1,10 @@
 # Wireframes
 
-## ![home-page](../docs/wireframes/home-page.jpg)
+Route URL | API Endpoint
+-|-
+/ |    
 
-HOME-PAGE  
-TODO:  
-FrontEnd Route URL: `/`  
-State: `Actions:`
-Components:
+![home](https://raw.githubusercontent.com/mateo-navarrete/find-your-buddy/master/docs/wireframes/home-page.jpg)
+--
 
-```
 
-```
-
----
-
-## ![animal-page](../docs/wireframes/animal-page.jpg)
-
-ANIMAL-PAGE  
-TODO:  
-FrontEnd Route URL: `/`  
-State: `Actions:`
-Components:
-
-```
-
-```
-
----
-
-## ![form-page](../docs/wireframes/form-page.jpg)
-
-FORM-PAGE  
-TODO:  
-FrontEnd Route URL: `/`  
-State: `Actions:`
-Components:
-
-```
-
-```
-
----
