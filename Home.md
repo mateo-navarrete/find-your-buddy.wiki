@@ -40,3 +40,7 @@ _TODO_
 
 # Photo
 ![Home Page](https://github.com/mateo-navarrete/find-your-buddy/blob/master/docs/photo/screencapture-localhost-3000-2019-06-01-16_05_45.png?raw=true)
+![Adoption form](https://github.com/mateo-navarrete/find-your-buddy/blob/master/docs/photo/screencapture-localhost-3000-form-2019-06-01-16_06_58.png?raw=true)
+![Single Profile](https://github.com/mateo-navarrete/find-your-buddy/blob/master/docs/photo/screencapture-localhost-3000-animals-1000001-2019-06-01-16_07_45.png?raw=true)
+![Cat search](https://github.com/mateo-navarrete/find-your-buddy/blob/master/docs/photo/screencapture-localhost-3000-cats-2019-06-01-16_06_09.png?raw=true)
+![Dog Search](https://github.com/mateo-navarrete/find-your-buddy/blob/master/docs/photo/screencapture-localhost-3000-dogs-2019-06-01-16_06_28.png?raw=true)
