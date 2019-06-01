@@ -36,3 +36,7 @@ __Objective__: Display Form & Animals
 _TODO_  
 - [ ] animals view  
 - [ ] form  
+
+
+# Photo
+![Home Page](https://github.com/mateo-navarrete/find-your-buddy/blob/master/docs/photo/screencapture-localhost-3000-2019-06-01-16_05_45.png?raw=true)
